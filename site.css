@@ -1,0 +1,106 @@
+﻿body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #fff;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    background: url('../images/logo.jpeg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+    body::before {
+        content: "";
+        position: fixed; 
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.65);
+        backdrop-filter: blur(3px);
+        z-index: -1;
+    }
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 12px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255,255,255,0.2);
+}
+
+    .navbar a {
+        color: #fff;
+        text-decoration: none;
+        font-weight: bold;
+        font-size: 16px;
+        transition: 0.3s;
+        padding: 6px 12px;
+        border-radius: 5px;
+    }
+
+        .navbar a:hover {
+            background: rgba(255,255,255,0.2);
+        }
+
+.page-container {
+    margin-top: 120px;
+    text-align: center;
+    padding: 20px;
+}
+
+   
+    .page-container h1 {
+        font-size: 42px;
+        margin-bottom: 15px;
+    }
+
+    .page-container p {
+        font-size: 18px;
+        color: #e0e0e0;
+        margin-bottom: 40px;
+    }
+
+
+.btn {
+    background: linear-gradient(to right, #8B0000, #5a0000);
+    color: #fff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 10px;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+    .btn:hover {
+        background: linear-gradient(to right, #a30000, #730000);
+        transform: scale(1.05);
+    }
+
+
+.card {
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px auto;
+    width: 300px;
+    backdrop-filter: blur(5px);
+}
+
+/* ===== FOOTER ===== */
+footer {
+    position: fixed; /* better than absolute */
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    color: #ccc;
+    font-size: 14px;
+}
